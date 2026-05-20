@@ -11,7 +11,7 @@
 - Databricks validation accelerators
 - FHIR interoperability validation
 
-# GenAI QA Agent Architecture
+# 1 GenAI QA Agent Architecture
 
 ```mermaid
 flowchart TB
@@ -47,4 +47,3 @@ O --> R[Azure DevOps]
 
 B --> S[Executive Governance Dashboard]
 ```
-
