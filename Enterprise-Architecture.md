@@ -1,4 +1,4 @@
-# 3 API + UI + Data Validation Flow
+# API + UI + Data Validation Flow
 
 ```mermaid
 flowchart TD
