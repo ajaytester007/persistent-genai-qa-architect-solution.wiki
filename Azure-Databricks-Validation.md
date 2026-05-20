@@ -1,4 +1,4 @@
-# 6. Databricks Medallion Validation Architecture
+# Databricks Medallion Validation Architecture
 
 ```mermaid
 flowchart LR
