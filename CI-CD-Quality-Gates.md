@@ -1,4 +1,4 @@
-# 2 CI/CD Quality Gate Architecture
+# CI/CD Quality Gate Architecture
 
 ```mermaid
 flowchart LR
