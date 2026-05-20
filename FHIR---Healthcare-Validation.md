@@ -1,4 +1,4 @@
-# 4 Healthcare Interoperability Validation Flow
+# Healthcare Interoperability Validation Flow
 
 ```mermaid
 flowchart LR
