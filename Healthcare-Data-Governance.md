@@ -1,4 +1,4 @@
-# 7. Enterprise Governance & Stewardship Flow
+# Enterprise Governance & Stewardship Flow
 
 ```mermaid
 flowchart TD
