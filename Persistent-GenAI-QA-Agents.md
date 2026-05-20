@@ -1,4 +1,4 @@
-# 5. Persistent Memory Architecture
+# Persistent Memory Architecture
 
 ```mermaid
 flowchart TB
