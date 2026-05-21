@@ -38,5 +38,9 @@
 
 # ```powershell
 
+
+
 # cd C:\\GitHub\\persistent\_genai\_qa\_architect\_solution\\persistent\_genai\_qa\_architect\_solution
+
+```
 
